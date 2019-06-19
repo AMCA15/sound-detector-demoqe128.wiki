@@ -28,13 +28,15 @@ Finalmente se verifico el correcto funcionamiento del prototipo final, utilizand
 
 En la siguiente imagen se muestra el montaje final de nuestro circuito de protección, donde se puede observar en la parte superior el circuito para los canales analógicos, y en la parte inferior el circuito para los canales digitales. Ademas podemos observar que en la esquina superior izquierda se encuentra el circuito regulador a 5 voltios que alimenta los operacionales utilizados. 
 
-![](images/MontajeFinal.jpg)
+![](https://github.com/AMCA15/sound-detector-demoqe128/blob/develop/Images/MontajeFinal.jpg)
 _Montaje circuito de protección_
+
+![](https://github.com/AMCA15/sound-detector-demoqe128/blob/develop/Images/Leds_DEMOQE.jpeg)
+_Onda sinusoidal osciloscopio real_
 
 En las siguientes imágenes podemos observar la comparación entre la señal vista en un osciloscopio digital vs la señal obtenida en nuestra interfaz gráfica. Se realizo la validación de nuestro proyecto para ondas de tipo sinusoidal, rectangular, triangular, todas estas a  100 Hz, y también se probo una onda TTL para los canales digitales. Con lo cual pudimos corroborar el correcto funcionamiento de nuestro proyecto.
 
-![](images/OndaSinusoidal.jpg)
-_Onda sinusoidal osciloscopio real_
+
 
 ![](images/EjecucionScope.jpg)
 _Onda sinusoidal en interfaz gráfica_

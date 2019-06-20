@@ -19,7 +19,7 @@ Podemos observar que una vez que incia el programa, primero se configura el puer
 
 La decodificación de la trama es un aspecto muy importante, debido a que si no es recibida la data en el orden correcto y si tampoco es decodificada en el orden correcto, podemos obtener lecturas erróneas o errores en la grafica bastantes notables. Para sincronizar la data que llega directamente del buffer, se utiliza el algoritmo mostrado a continuación.
 
-![](images/Diagrama_de_Flujo_sincronizacion.jpg)
+![](https://github.com/AMCA15/sound-detector-demoqe128/blob/develop/Images/Diagrama_Sincronizacion.jpg)
 _Diagrama de flujo sincronización_
 
 luego de obtener la data sincronizada se procede a separar esta en cada byte, para luego extraer los canales digitales de los bytes 1 y 3 según la convención utilizada en el protocolo. Por último se realiza una mascara para extraer los 6 bits (high y low) para los canales 1 y 2, correspondiente a los bytes 0 y 1 para el canal 1 y 2 y 3 para el canal 2.

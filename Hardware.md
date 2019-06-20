@@ -1,8 +1,8 @@
 # Contenido:
-* [Circuitos de acondicionamiento para los canales](#Circuitos-de-acondicionamiento-para-los-canales)
+* [Circuitos de acondicionamiento para el canal de adquisición](#Circuitos-de-acondicionamiento-para-el-canal-de-adquisición)
 * [Esquemáticos](#Esquemáticos)
 * [Montaje](#Montaje) 
-### Circuitos de acondicionamiento para los canales
+### Circuitos de acondicionamiento para el canal de adquisición
 
 Para realizar una adquisición adecuada de la señal eléctrica, es necesario desarrollar un circuito que permita acondicionar la señal y convertirla a otro formato fácil de leer. Para nuestro caso donde deseamos leer una señal que proviene de un generador de funciones, utilizamos los siguientes segmentos de circuitos para nuestro canal de adquisición:
 
@@ -18,15 +18,15 @@ Para el circuito de buffer para los canales analógicos, se utilizo el integrado
 Por último a la salida de ambos circuitos se utilizaron protecciones para en caso de que se este utilizando una señal con alto voltaje este no queme el microcontrolador. Para ello se utilizaron un divisor de voltaje con resistencias de 15K ohms y 22K ohms y ademas se puede colocar otra resistencia de 200 ohms con un diodo zener BZX55C10. En nuestro caso al conocer la señal de entrada siempre, se decidio eliminar la parte con la resistencia y el zener, debido a que esta puede influir en la señal final que entra en el microcontrolador, haciendola distinta a la del generador de funciones.
 
 ### Esquemáticos
-![Circuito Regulador](images/CircuitoRegulador.jpg)
+![](https://github.com/AMCA15/sound-detector-demoqe128/blob/develop/Images/CircuitoRegulador.jpg)
 _Circuito Regulador_
 
-![Circuito Adquisición Analogico](images/Circuito_Adquisicion_Analogico.jpg)
+![](https://github.com/AMCA15/sound-detector-demoqe128/blob/develop/Images/Circuito_Adquisicion_Analogico.jpg)
 _Circuito Adquisición Analógico_
 
-![Circuito Adquisicion Digital](images/Circuito_Adquisicion_Digital.jpg)
-_Circuito Adquisición Digital_
+![](https://github.com/AMCA15/sound-detector-demoqe128/blob/develop/Images/Circuito_amplificadorElectret.jpg)
+_Circuito Amplificador Electret_
 
 ###  Montaje 
 
-![](images/MontajeFinal.jpg)
+![](https://github.com/AMCA15/sound-detector-demoqe128/blob/develop/Images/MontajeFinal.jpg)

@@ -1,9 +1,9 @@
 # Contenido:
 * [Código del Microcontrolador](https://github.com/AMCA15/sound-detector-demoqe128)
-* [Adquisición de señales analógicas](#Adquisición-de-señales-analógicas)
+* [Funcionamiento del Microcontrolador](#Funcionamiento-del-Microcontrolador)
 * [Protocolo de comunicación](#Protocolo-de-comunicación)
 
-### Adquisición de señales analógicas
+### Funcionamiento del Microcontrolador
 ![Configuración Microcontrolador](images/micro-normal.png)
 _Configuración Microcontrolador_
 ![Interrupciones Microcontrolador](images/micro-interrupt.jpg)

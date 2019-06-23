@@ -6,9 +6,6 @@
 El presente proyecto consiste en el desarrollo del prototipo de un dispositivo digital de captura de ondas sonoras (detector de sonido) para la implementación de un sonómetro con alarma para valores sobre un umbral establecido. Dicha aplicación esta implementado sobre una tarjeta de desarrollo DEMOQE128.
 
 El detector de sonido se basa en un sensor analógico para la captura de las ondas sonoras (micrófono) de tipo “electret”, con el cual se puede alcanzar una respuesta en frecuencia de hasta 15 KHz, y una sensibilidad entre -50 dB y -70dB. Para el diseño del detector se basó en implementar un circuito el cual es activado por sonido y luego a través de la adquisición de dicho sonido se transmite de manera serial los datos hacia una PC a través del protocolo RS-232 con lo que se complementará con su procesamiento y visualización sobre la pantalla la cual cuenta el computador, la cual permitirá visualizar el comportamiento del circuito demostrando sus funciones. Además mediante la interfaz gráfica se puede fijar un valor de umbral para que cuando la señal de entrada supere este se active una alarma, que en nuestro caso sera un LED del DEMOQE128 que notifica al usuario que dicho valor predeterminado ha sido superado.
-![](images/microfono-electret-ensamble.jpg)
-
-_Micrófono Electret_
 
 ## Características principales
 

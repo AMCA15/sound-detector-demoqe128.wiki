@@ -20,16 +20,16 @@ Para el circuito de buffer, se utilizo el integrado LM324N el cual consta de 4 O
 Por último a la salida del circuito se utilizo proteccion para en caso de que se este utilizando una señal con alto voltaje este no queme el microcontrolador. Para ello se utilizaron un divisor de voltaje con resistencias de 15K ohms y 22K ohms y ademas se puede colocar otra resistencia de 200 ohms con un diodo zener BZX55C10. En nuestro caso al conocer la señal de entrada siempre, se decidió eliminar la parte con la resistencia y el zener, debido a que esta puede influir en la señal final que entra en el microcontrolador, haciéndola distinta a la del generador de funciones.
 
 ### Esquemáticos
-![](https://github.com/AMCA15/sound-detector-demoqe128/blob/develop/Images/CircuitoRegulador.jpg)
+![](images/CircuitoRegulador.jpg)
 _Circuito Regulador_
 
-![](https://github.com/AMCA15/sound-detector-demoqe128/blob/develop/Images/Circuito_amplificadorElectret.JPG)
+![](images/Circuito_amplificadorElectret.JPG)
 _Circuito Amplificador Electret_
 
 
-![](https://github.com/AMCA15/sound-detector-demoqe128/blob/develop/Images/Circuito_Adquisicion_Analogico.jpg)
+![](images/Circuito_Adquisicion_Analogico.jpg)
 _Circuito Adquisición Analógico_
 
 ###  Montaje 
 
-![](https://github.com/AMCA15/sound-detector-demoqe128/blob/develop/Images/MontajeFinal.jpg)
+![](images/MontajeFinal.jpg)

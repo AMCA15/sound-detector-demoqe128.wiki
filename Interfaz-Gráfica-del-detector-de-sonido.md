@@ -10,7 +10,7 @@
 
 Para la interfaz gráfica se utilizo la siguiente metodología, para las funciones de recopilación de la data del puerto serial y demás funciones dentro de esta.  
 
-![](https://github.com/AMCA15/sound-detector-demoqe128/blob/develop/Images/Diagrama_interfazPC.jpg)
+![](images/Diagrama_interfazPC.jpg)
 _Diagrama de flujo GUI_
 
 Podemos observar que una vez que incia el programa, primero se configura el puerto serial a utilizar, con la tasa de velocidad (igual en el microcontrolador), también se configuran los diferentes callbacks que actuan como condicionales para funciones como la modificación de amplitud y tiempo de la onda de sonido captada, o para la modificación del umbral que se desea detectar, como las funciones de comparación de la señal de entrada con el umbral o la de parar la alarma si esta se encuentra activada. Por último si la data es recibida, el canal se decodifica y procesa el dato y por último actualiza la función de graficación.
@@ -21,7 +21,7 @@ La decodificación de la trama es un aspecto muy importante para nuestra aplicac
 
 Para sincronizar la data que llega directamente del buffer de MATLAB, se utiliza el algoritmo mostrado a continuación.
 
-![](https://github.com/AMCA15/sound-detector-demoqe128/blob/develop/Images/Diagrama_Sincronizacion.jpg)
+![](images/Diagrama_Sincronizacion.jpg)
 _Diagrama de flujo sincronización_
 
 luego de obtener la data sincronizada se procede a separar esta en cada byte, para luego extraer la información del micrófono realizando mascaras para extraer los 4 ultimos bits de cada byte (high y low) para posteriormente juntarlos en una variable. Para los sensores digitales se realiza de la misma manera, realizando en este caso una mascara con el byte 1 según la convención utilizada en el protocolo para cada sensor. 
@@ -58,5 +58,5 @@ Por último las funciones de initAnimatedLines y unpack, tienen la funcion del d
 
 Ejecución de la GUI diseñada.
 
-![](https://github.com/AMCA15/sound-detector-demoqe128/blob/develop/Images/OndaSinusoidal_FiltroOFF.JPG)
+![](images/OndaSinusoidal_FiltroOFF.JPG)
 _Prueba de la Interfaz Gráfica_

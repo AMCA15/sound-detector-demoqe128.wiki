@@ -4,14 +4,14 @@
 * [Protocolo de comunicación](#Protocolo-de-comunicación)
 
 ### Funcionamiento del Microcontrolador
-![](https://github.com/AMCA15/sound-detector-demoqe128/blob/develop/Images/Funcionamiento_micro.jpg)
+![](images/Funcionamiento_micro.jpg)
 _Configuración Microcontrolador_
 
 ###  Protocolo de comunicación
 
 Para la comunicación entre el microcontrolador y la PC, es necesario definir una trama de acuerdo a las necesidades del proyecto, la cual es la unidad de envió de datos para transportar la información y que permite en la recepción la extracción de dicha información de manera correcta y ordenada. Es por ello que se realizo la siguiente codificación, de acuerdo a las necesidades del proyecto, donde se requiere enviar la información sobre un sensor analógico (8 bits), y la información de dos sensores digitales (1 bit). 
 
-![](https://github.com/AMCA15/sound-detector-demoqe128/blob/develop/Images/Trama_utilizada.jpg)
+![](images/Trama_utilizada.jpg)
 
 _Trama para la comunicación_
 
